@@ -1,0 +1,15 @@
+[00:00:04.192] Server  LOG     
+[00:00:04.194] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:04.195] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:04.199] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:04.199] Server  LOG     
+[00:00:04.200] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:04.201] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:04.202] Server  LOG     
+[00:00:04.668] Server  LOG      ✓ Ready in 3.6s
+[00:00:15.990] Server  LOG      ○ Compiling / ...
+[00:00:21.625] Server  WARN     ⚠ Unsupported metadata viewport is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[00:00:22.511] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
